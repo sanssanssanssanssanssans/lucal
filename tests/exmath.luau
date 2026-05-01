@@ -1,0 +1,16 @@
+local function near(actual: number, expected: number, epsilon: number?)
+    epsilon = epsilon or 1e-12
+    assert(math.abs(actual - expected) <= epsilon, `expected {expected}, got {actual}`)
+end
+near(exmath.lerp(0, 10, 0), 0)
+near(exmath.lerp(0, 10, 0.5), 5)
+near(exmath.lerp(0, 10, 1), 10)
+assert(exmath.clamp(5, 0, 10) == 5)
+assert(exmath.clamp(-5, 0, 10) == 0)
+assert(exmath.clamp(15, 0, 10) == 10)
+assert(exmath.round(2.4) == 2)
+assert(exmath.round(2.5) == 3)
+assert(exmath.round(-2.5) == -3)
+near(exmath.PI, math.pi)
+near(exmath.E, 2.718281828459045)
+near(exmath.PHI, 1.618033988749895)

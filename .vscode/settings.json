@@ -1,0 +1,13 @@
+{
+  "files.associations": {
+    "*.luau": "luau",
+    "*.d.luau": "luau"
+  },
+  "luau-lsp.platform.type": "standard",
+  "luau-lsp.types.definitionFiles": {
+    "fs": "types/fs.d.luau",
+    "exmath": "types/exmath.d.luau"
+  },
+  "robloxLsp.diagnostics.enable": false,
+  "Lua.diagnostics.enable": false
+}
